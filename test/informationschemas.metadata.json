@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"organization":{"$numberInt":"1"}},"name":"organization_1","background":true}],"uuid":"1e4e4340391045cb848e6420b91e7f28","collectionName":"informationschemas","type":"collection"}
